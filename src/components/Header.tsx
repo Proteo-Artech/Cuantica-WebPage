@@ -243,6 +243,7 @@ export default function Header() {
           isMenuOpen ? "translate-x-0" : "translate-x-full"
         }`}
         aria-hidden={!isMenuOpen}
+        inert={!isMenuOpen}
       >
         <div className="flex flex-col h-full">
           <div className="flex items-center justify-between px-6 pt-5 pb-6 border-b border-[var(--color-beige-rose)]">

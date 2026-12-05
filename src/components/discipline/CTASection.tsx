@@ -3,9 +3,13 @@ import { FaArrowRight } from "react-icons/fa";
 
 interface CTASectionProps {
   disciplineName: string;
+  ctaText?: string;
 }
 
-export default function CTASection({ disciplineName }: CTASectionProps) {
+export default function CTASection({
+  disciplineName,
+  ctaText = "Reserva tu clase",
+}: CTASectionProps) {
   return (
     <section
       className="relative w-full overflow-hidden"
@@ -62,9 +66,9 @@ export default function CTASection({ disciplineName }: CTASectionProps) {
             <div className="mt-8 lg:mt-10 flex flex-wrap gap-3 justify-center">
               <Link
                 href="/#contacto"
-                className="hero-cta inline-flex items-center gap-2.5 px-7 py-3 rounded-full text-sm sm:text-base font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className="hero-cta inline-flex items-center gap-2.5 px-7 py-3 rounded-full text-sm sm:text-base font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-plum)]"
               >
-                Reserva tu clase
+                {ctaText}
                 <FaArrowRight className="text-[13px]" aria-hidden />
               </Link>
               <Link

@@ -1,10 +1,5 @@
 import { TbCheck } from "react-icons/tb";
-import { ReactNode } from "react";
-
-interface Highlight {
-  phrase: string;
-  color: "plum" | "pink";
-}
+import { Highlight, renderWithHighlights } from "@/utils/highlights";
 
 interface AudienceSectionProps {
   title: string;
@@ -14,43 +9,6 @@ interface AudienceSectionProps {
   pullQuote?: string;
 }
 
-const colorMap: Record<Highlight["color"], string> = {
-  plum: "var(--color-plum)",
-  pink: "var(--color-pink-vibrant)",
-};
-
-function renderWithHighlights(
-  text: string,
-  highlights: Highlight[] = []
-): ReactNode {
-  if (!highlights.length) return text;
-  const found: Array<{ start: number; end: number; color: string }> = [];
-  for (const { phrase, color } of highlights) {
-    const idx = text.indexOf(phrase);
-    if (idx === -1) continue;
-    found.push({ start: idx, end: idx + phrase.length, color: colorMap[color] });
-  }
-  if (!found.length) return text;
-  found.sort((a, b) => a.start - b.start);
-  const parts: ReactNode[] = [];
-  let cursor = 0;
-  found.forEach((hit, i) => {
-    if (hit.start > cursor) parts.push(text.slice(cursor, hit.start));
-    parts.push(
-      <span
-        key={`h-${i}`}
-        className="font-semibold"
-        style={{ color: hit.color }}
-      >
-        {text.slice(hit.start, hit.end)}
-      </span>
-    );
-    cursor = hit.end;
-  });
-  if (cursor < text.length) parts.push(text.slice(cursor));
-  return parts;
-}
-
 export default function AudienceSection({
   title,
   description,
@@ -58,6 +16,12 @@ export default function AudienceSection({
   highlights,
   pullQuote,
 }: AudienceSectionProps) {
+  // "¿Para quién" va en mayúsculas y el resto del título en itálica.
+  const prefix = "¿Para quién ";
+  const hasPrefix = title.startsWith(prefix);
+  const lead = hasPrefix ? prefix.trim() : "";
+  const rest = hasPrefix ? title.slice(prefix.length) : title;
+
   return (
     <section
       className="relative w-full overflow-hidden"
@@ -76,18 +40,17 @@ export default function AudienceSection({
         <div className="w-full max-w-5xl mx-auto">
           <div className="text-center max-w-2xl mx-auto mb-10 lg:mb-14">
             <h2 className="about-title text-3xl sm:text-4xl md:text-5xl font-bold tracking-[0.01em] text-[var(--color-black-soft)] leading-[0.95] uppercase">
-              ¿Para quién
+              {lead}
               <span
                 className="block italic font-normal normal-case tracking-[-0.01em] mt-1"
                 style={{ color: "var(--color-plum)" }}
               >
-                es esta clase?
+                {rest}
               </span>
             </h2>
             <p className="mt-7 text-[15px] sm:text-base lg:text-[17px] text-[var(--color-black-soft)]/80 leading-[1.7] font-light">
-              {renderWithHighlights(description, highlights)}
+              {renderWithHighlights(description, highlights, "font-semibold")}
             </p>
-            {title && <span className="sr-only">{title}</span>}
           </div>
 
           {items && items.length > 0 && (

@@ -3,7 +3,6 @@ import { promises as fs } from "fs";
 import path from "path";
 import { Metadata } from "next";
 import Image from "next/image";
-import { ReactNode } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import BenefitsSection from "@/components/discipline/BenefitsSection";
@@ -12,39 +11,7 @@ import AudienceSection from "@/components/discipline/AudienceSection";
 import FAQSection from "@/components/discipline/FAQSection";
 import CTASection from "@/components/discipline/CTASection";
 import DisciplineSEO from "@/components/discipline/DisciplineSEO";
-
-const highlightColor: Record<"plum" | "pink", string> = {
-  plum: "var(--color-pink-pastel)",
-  pink: "var(--color-pink-vibrant)",
-};
-
-function renderHeroText(
-  text: string,
-  highlights?: Array<{ phrase: string; color: "plum" | "pink" }>
-): ReactNode {
-  if (!highlights || !highlights.length) return text;
-  const hits: Array<{ start: number; end: number; color: string }> = [];
-  for (const { phrase, color } of highlights) {
-    const idx = text.indexOf(phrase);
-    if (idx === -1) continue;
-    hits.push({ start: idx, end: idx + phrase.length, color: highlightColor[color] });
-  }
-  if (!hits.length) return text;
-  hits.sort((a, b) => a.start - b.start);
-  const parts: ReactNode[] = [];
-  let cursor = 0;
-  hits.forEach((h, i) => {
-    if (h.start > cursor) parts.push(text.slice(cursor, h.start));
-    parts.push(
-      <span key={`h-${i}`} className="font-medium" style={{ color: h.color }}>
-        {text.slice(h.start, h.end)}
-      </span>
-    );
-    cursor = h.end;
-  });
-  if (cursor < text.length) parts.push(text.slice(cursor));
-  return parts;
-}
+import { Highlight, darkBg, renderWithHighlights } from "@/utils/highlights";
 
 // Marcar la página como renderizada en el servidor
 export const dynamic = "force-static";
@@ -58,8 +25,9 @@ interface Discipline {
     title: string;
     subtitle?: string;
     description: string;
-    descriptionHighlights?: Array<{ phrase: string; color: "plum" | "pink" }>;
+    descriptionHighlights?: Highlight[];
     tagline?: string;
+    taglineHighlights?: Highlight[];
     mainImage: string;
     heroImageAspect?: string;
     heroImageObjectPosition?: string;
@@ -72,7 +40,7 @@ interface Discipline {
       title: string;
       description: string;
       icon: string;
-      highlights?: Array<{ phrase: string; color: "plum" | "pink" }>;
+      highlights?: Highlight[];
     }>;
   };
   whyCuantica: {
@@ -80,7 +48,7 @@ interface Discipline {
     description: string;
     secondaryDescription?: string;
     pullQuote?: string;
-    highlights?: Array<{ phrase: string; color: "plum" | "pink" }>;
+    highlights?: Highlight[];
     image: {
       url: string;
       alt: string;
@@ -90,7 +58,7 @@ interface Discipline {
     title: string;
     description: string;
     items?: string[];
-    highlights?: Array<{ phrase: string; color: "plum" | "pink" }>;
+    highlights?: Highlight[];
     pullQuote?: string;
   };
   faqs: Array<{
@@ -135,8 +103,8 @@ export default async function DisciplinePage(props: {
       <Header />
       <main className="min-h-screen bg-[var(--color-black-soft)]">
         <section className="relative w-full overflow-hidden bg-[var(--color-black-soft)] pt-32 sm:pt-36 lg:pt-40">
-          <div className="grid lg:grid-cols-2 gap-0 lg:min-h-[600px] lg:max-h-[680px]">
-            <div className="relative flex flex-col justify-center px-6 sm:px-10 lg:px-14 xl:px-20 pt-8 sm:pt-10 lg:pt-0 pb-14 lg:py-16 order-2 lg:order-1">
+          <div className="grid lg:grid-cols-2 gap-0 lg:min-h-[600px]">
+            <div className="relative flex flex-col justify-center px-6 sm:px-10 lg:px-14 xl:px-20 pt-8 sm:pt-10 pb-14 lg:py-16 order-2 lg:order-1">
               <div className="w-full max-w-xl">
                 <span
                   className="animate-fade-in hidden sm:flex items-center gap-3 mb-6 lg:mb-8"
@@ -192,9 +160,11 @@ export default async function DisciplinePage(props: {
                   className={`hero-supporting animate-fade-in ${discipline.heroSection.subtitle ? "mt-5 sm:mt-6" : "mt-6 sm:mt-7"} text-sm sm:text-base lg:text-[17px] leading-relaxed font-light text-white/80`}
                   style={{ animationDelay: "260ms" }}
                 >
-                  {renderHeroText(
+                  {renderWithHighlights(
                     discipline.heroSection.description,
-                    discipline.heroSection.descriptionHighlights
+                    discipline.heroSection.descriptionHighlights,
+                    "font-medium",
+                    darkBg
                   )}
                 </p>
 
@@ -206,23 +176,12 @@ export default async function DisciplinePage(props: {
                       fontFamily: '"Playfair Display", Georgia, serif',
                     }}
                   >
-                    {(() => {
-                      const full = discipline.heroSection.tagline;
-                      const accent = "vivir una experiencia que transforma";
-                      const idx = full.indexOf(accent);
-                      if (idx === -1) return full;
-                      return (
-                        <>
-                          {full.slice(0, idx)}
-                          <span
-                            style={{ color: "var(--color-pink-pastel)" }}
-                          >
-                            {full.slice(idx, idx + accent.length)}
-                          </span>
-                          {full.slice(idx + accent.length)}
-                        </>
-                      );
-                    })()}
+                    {renderWithHighlights(
+                      discipline.heroSection.tagline,
+                      discipline.heroSection.taglineHighlights,
+                      "",
+                      darkBg
+                    )}
                   </p>
                 )}
 
@@ -241,7 +200,7 @@ export default async function DisciplinePage(props: {
             </div>
 
             <div
-              className={`relative order-1 lg:order-2 overflow-hidden rounded-tl-3xl lg:aspect-auto lg:min-h-[600px] lg:max-h-[680px] ${
+              className={`relative order-1 lg:order-2 overflow-hidden rounded-tl-3xl lg:aspect-auto lg:min-h-[600px] ${
                 discipline.heroSection.heroImageAspect ??
                 "aspect-[4/5] sm:aspect-[16/11]"
               }`}
@@ -276,7 +235,10 @@ export default async function DisciplinePage(props: {
         {discipline.benefits && <BenefitsSection {...discipline.benefits} />}
         <AudienceSection {...discipline.audience} />
         <FAQSection faqs={discipline.faqs} />
-        <CTASection disciplineName={discipline.name} />
+        <CTASection
+          disciplineName={discipline.name}
+          ctaText={discipline.heroSection.ctaText}
+        />
       </main>
       <Footer />
     </>

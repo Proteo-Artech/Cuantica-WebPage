@@ -55,40 +55,46 @@ export default function FAQSection({ faqs }: FAQSectionProps) {
                       : "0 4px 16px -10px rgba(168, 48, 127, 0.15)",
                   }}
                 >
-                  <button
-                    type="button"
-                    onClick={() => setOpenIndex(isOpen ? null : index)}
-                    className="relative z-10 w-full flex items-center justify-between gap-4 px-5 lg:px-6 py-4 lg:py-5 text-left"
-                    aria-expanded={isOpen}
-                  >
-                    <h3
-                      className="text-[15px] lg:text-base leading-snug transition-colors duration-200"
-                      style={{
-                        color: isOpen
-                          ? "var(--color-plum)"
-                          : "var(--color-black-soft)",
-                        fontWeight: isOpen ? 600 : 500,
-                      }}
+                  <h3>
+                    <button
+                      type="button"
+                      onClick={() => setOpenIndex(isOpen ? null : index)}
+                      className="relative z-10 w-full flex items-center justify-between gap-4 px-5 lg:px-6 py-4 lg:py-5 text-left"
+                      aria-expanded={isOpen}
                     >
-                      {faq.question}
-                    </h3>
-                    <span
-                      className="w-8 h-8 shrink-0 rounded-full flex items-center justify-center transition-colors duration-300"
-                      style={{
-                        background: isOpen
-                          ? "var(--color-pink-vibrant)"
-                          : "rgba(238, 33, 127, 0.1)",
-                      }}
-                    >
-                      <TbPlus
-                        className="w-4 h-4 transition-all duration-300"
+                      <span
+                        className="text-[15px] lg:text-base leading-snug transition-colors duration-200"
                         style={{
-                          color: isOpen ? "#ffffff" : "var(--color-pink-vibrant)",
-                          transform: isOpen ? "rotate(45deg)" : "rotate(0deg)",
+                          color: isOpen
+                            ? "var(--color-plum)"
+                            : "var(--color-black-soft)",
+                          fontWeight: isOpen ? 600 : 500,
                         }}
-                      />
-                    </span>
-                  </button>
+                      >
+                        {faq.question}
+                      </span>
+                      <span
+                        className="w-8 h-8 shrink-0 rounded-full flex items-center justify-center transition-colors duration-300"
+                        style={{
+                          background: isOpen
+                            ? "var(--color-pink-vibrant)"
+                            : "rgba(238, 33, 127, 0.1)",
+                        }}
+                      >
+                        <TbPlus
+                          className="w-4 h-4 transition-all duration-300"
+                          style={{
+                            color: isOpen
+                              ? "#ffffff"
+                              : "var(--color-pink-vibrant)",
+                            transform: isOpen
+                              ? "rotate(45deg)"
+                              : "rotate(0deg)",
+                          }}
+                        />
+                      </span>
+                    </button>
+                  </h3>
 
                   <div
                     className="grid transition-[grid-template-rows] duration-300 ease-out"

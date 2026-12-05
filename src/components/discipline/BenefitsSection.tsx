@@ -6,12 +6,8 @@ import {
   TbYinYang,
   TbHeartHandshake,
 } from "react-icons/tb";
-import { ComponentType, ReactNode } from "react";
-
-interface Highlight {
-  phrase: string;
-  color: "plum" | "pink";
-}
+import { ComponentType } from "react";
+import { Highlight, renderWithHighlights } from "@/utils/highlights";
 
 interface Benefit {
   title: string;
@@ -44,43 +40,6 @@ const accentMap = [
   "var(--color-plum)",
   "var(--color-pink-vibrant)",
 ];
-
-const colorMap: Record<Highlight["color"], string> = {
-  plum: "var(--color-plum)",
-  pink: "var(--color-pink-vibrant)",
-};
-
-function renderWithHighlights(
-  text: string,
-  highlights: Highlight[] = []
-): ReactNode {
-  if (!highlights.length) return text;
-  const found: Array<{ start: number; end: number; color: string }> = [];
-  for (const { phrase, color } of highlights) {
-    const idx = text.indexOf(phrase);
-    if (idx === -1) continue;
-    found.push({ start: idx, end: idx + phrase.length, color: colorMap[color] });
-  }
-  if (!found.length) return text;
-  found.sort((a, b) => a.start - b.start);
-  const parts: ReactNode[] = [];
-  let cursor = 0;
-  found.forEach((hit, i) => {
-    if (hit.start > cursor) parts.push(text.slice(cursor, hit.start));
-    parts.push(
-      <span
-        key={`h-${i}`}
-        className="font-semibold"
-        style={{ color: hit.color }}
-      >
-        {text.slice(hit.start, hit.end)}
-      </span>
-    );
-    cursor = hit.end;
-  });
-  if (cursor < text.length) parts.push(text.slice(cursor));
-  return parts;
-}
 
 function resolveIcon(iconKey: string, title: string): IconComponent {
   if (iconMap[iconKey]) return iconMap[iconKey];
@@ -163,7 +122,7 @@ export default function BenefitsSection({
                     {benefit.title}
                   </h3>
                   <p className="relative z-10 text-sm lg:text-[15px] text-[var(--color-black-soft)]/90 leading-[1.7] font-light">
-                    {renderWithHighlights(benefit.description, benefit.highlights)}
+                    {renderWithHighlights(benefit.description, benefit.highlights, "font-semibold")}
                   </p>
                 </div>
               );

@@ -86,6 +86,13 @@ export default function RootLayout({
   return (
     <html lang="es" suppressHydrationWarning={true}>
       <head>
+        {/* Fuentes por <link> y no por @import en el CSS: se descargan en paralelo al CSS en vez de después. */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+        />
         <link rel="icon" href="/icono-rosa.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/icono-rosa.svg" />
 
