@@ -135,7 +135,6 @@ export default function DisciplineCarousel() {
         {PHASES.map((phase, phaseIdx) => {
           const items = byPhase[phase.key];
           if (!items.length) return null;
-          const isWellness = phase.key === "wellness";
           return (
             <div
               key={phase.key}
@@ -167,11 +166,7 @@ export default function DisciplineCarousel() {
               </div>
 
               <div
-                className={
-                  isWellness
-                    ? "grid grid-cols-2 gap-3 sm:gap-4 lg:gap-6 max-w-4xl"
-                    : "grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 lg:gap-6"
-                }
+                className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 lg:gap-6"
               >
                 {items.map((discipline, index) => (
                   <Link

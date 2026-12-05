@@ -4,13 +4,14 @@ import { TbMapPin, TbMail, TbPhone } from "react-icons/tb";
 import { FaFacebookF, FaInstagram, FaTiktok } from "react-icons/fa";
 
 const disciplinas: [string, string][] = [
-  ["Chair Dance", "/disciplinas/chair-dance"],
-  ["Danzas Polinesias", "/disciplinas/danzas-polinesias"],
-  ["Flexibilidad", "/disciplinas/flexibilidad"],
-  ["Floorwork", "/disciplinas/floorwork"],
   ["Heels Dance", "/disciplinas/heels-dance"],
-  ["Sonoterapia", "/disciplinas/sonoterapia"],
+  ["Floorwork", "/disciplinas/floorwork"],
+  ["Chair Dance", "/disciplinas/chair-dance"],
+  ["Ori Tahiti", "/disciplinas/danzas-polinesias"],
+  ["Flexibilidad", "/disciplinas/flexibilidad"],
   ["Yoga", "/disciplinas/yoga"],
+  ["Sonoterapia", "/disciplinas/sonoterapia"],
+  ["Terapia Física y Ocupacional para el Adulto Mayor", "/disciplinas/terapia-fisica-ocupacional"],
 ];
 
 const enlaces: [string, string][] = [
@@ -106,7 +107,7 @@ export default function Footer() {
 
           <div className="grid md:grid-cols-3 gap-10 lg:gap-14 mb-14 lg:mb-16">
             <div>
-              <h4 className="footer-heading mb-6">Disciplinas</h4>
+              <h3 className="footer-heading mb-6">Disciplinas</h3>
               <ul className="flex flex-col gap-2.5">
                 {disciplinas.map(([label, href]) => (
                   <li key={href}>
@@ -119,7 +120,7 @@ export default function Footer() {
             </div>
 
             <div>
-              <h4 className="footer-heading mb-6">Enlaces rápidos</h4>
+              <h3 className="footer-heading mb-6">Enlaces rápidos</h3>
               <ul className="flex flex-col gap-2.5">
                 {enlaces.map(([label, href]) => (
                   <li key={href}>
@@ -132,7 +133,7 @@ export default function Footer() {
             </div>
 
             <div>
-              <h4 className="footer-heading mb-6">Contacto</h4>
+              <h3 className="footer-heading mb-6">Contacto</h3>
               <div className="flex flex-col gap-4 text-white/70 text-sm font-light leading-relaxed">
                 <a
                   href="https://www.google.com/maps/place/Cuántica+Studio/data=!4m2!3m1!1s0x0:0xe8b367ba7bef8c99?sa=X&ved=1t:2428&ictx=111"

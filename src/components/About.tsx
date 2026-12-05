@@ -27,7 +27,7 @@ export default function About() {
   ];
 
   const stats = [
-    { value: "9", label: "Disciplinas únicas" },
+    { value: "8", label: "Disciplinas únicas" },
     { value: "100%", label: "Inclusivo para todos los niveles" },
     { value: "∞", label: "Crecimiento sin límites" },
   ];
