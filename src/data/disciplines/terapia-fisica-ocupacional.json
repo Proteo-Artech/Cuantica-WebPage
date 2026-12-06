@@ -5,22 +5,31 @@
   "heroSection": {
     "title": "Terapia Física y Ocupacional",
     "subtitle": "Rehabilitación geriátrica especializada para adultos mayores en Toluca, Metepec y Zinacantepec",
-    "description": "La terapia física y ocupacional para adultos mayores combina ejercicios de movilidad, fortalecimiento y equilibrio con técnicas adaptativas para las actividades de la vida diaria. Su objetivo es prevenir caídas, recuperar funcionalidad y sostener la independencia con seguridad, en sesiones diseñadas específicamente para la tercera edad.",
+    "description": "La terapia física y la terapia ocupacional se complementan para promover un envejecimiento activo, favorecer la funcionalidad y contribuir a una mejor calidad de vida. Se trabajan aspectos como la movilidad articular, la fuerza muscular, el equilibrio, la coordinación y la flexibilidad.",
     "descriptionHighlights": [
-      { "phrase": "sostener la independencia con seguridad", "color": "plum" }
+      {
+        "phrase": "envejecimiento activo",
+        "color": "plum"
+      }
     ],
     "mainImage": "/disciplines/terapia-fisica.webp",
     "ctaText": "¡Comienza tu rehabilitación!",
     "ctaLink": "/#contacto"
   },
   "whyCuantica": {
-    "title": "¿Por qué elegir Cuántica Studio para tu rehabilitación?",
-    "description": "En Cuántica Studio combinamos terapia física y terapia ocupacional en un mismo plan de atención, pensado para adultos mayores que buscan mantenerse activos e independientes.",
-    "secondaryDescription": "Cada sesión se adapta a tu condición física y a tus actividades diarias reales, con seguimiento cercano y un ambiente cálido que reduce el miedo a moverte y te da confianza para progresar de forma segura.",
-    "pullQuote": "Queremos que recuperes movilidad y autonomía a tu propio ritmo, acompañada de un equipo que cuida tu bienestar integral.",
+    "title": "¿Por qué elegir Cuántica Studio?",
+    "description": "En Cuántica Studio creemos que el movimiento y el bienestar no tienen edad. Por eso, ofrecemos un espacio donde las personas adultas mayores pueden trabajar sus capacidades físicas y funcionales a través de actividades adaptadas a sus posibilidades, necesidades y ritmo personal.",
+    "secondaryDescription": "Las actividades se adaptan a las condiciones, capacidades y necesidades de cada participante.",
+    "pullQuote": "Buscamos que cada participante se sienta acompañado, seguro y motivado durante su proceso, respetando sus tiempos y reconociendo la importancia de conservar su independencia.",
     "highlights": [
-      { "phrase": "plan de atención", "color": "plum" },
-      { "phrase": "progresar de forma segura", "color": "pink" }
+      {
+        "phrase": "el movimiento y el bienestar no tienen edad",
+        "color": "plum"
+      },
+      {
+        "phrase": "acompañado, seguro y motivado",
+        "color": "pink"
+      }
     ],
     "image": {
       "url": "/disciplines/terapia-fisica.webp",
@@ -33,68 +42,82 @@
     "items": [
       {
         "title": "Movilidad y fuerza",
-        "description": "Mejoras rango de movimiento articular, flexibilidad y fuerza muscular con ejercicios adaptados a adultos mayores para sostener una vida activa.",
+        "description": "Se trabajan ejercicios de movilidad articular, fortalecimiento muscular y flexibilidad, adaptados a cada participante.",
         "icon": "body",
         "highlights": [
-          { "phrase": "rango de movimiento articular", "color": "plum" }
+          {
+            "phrase": "movilidad articular",
+            "color": "plum"
+          }
         ]
       },
       {
-        "title": "Equilibrio y prevención de caídas",
-        "description": "Entrenas estabilidad postural y marcha segura con programas específicos que reducen el riesgo de caídas y de lesiones a largo plazo.",
+        "title": "Equilibrio y coordinación",
+        "description": "Ejercicios de equilibrio y coordinación para moverte con mayor seguridad en tu día a día.",
         "icon": "balance",
         "highlights": [
-          { "phrase": "reducen el riesgo de caídas", "color": "pink" }
+          {
+            "phrase": "equilibrio y coordinación",
+            "color": "pink"
+          }
         ]
       },
       {
         "title": "Autonomía en la vida diaria",
-        "description": "Recuperas destrezas para realizar tus actividades cotidianas con mayor independencia y bienestar emocional, acompañada de un equipo profesional.",
+        "description": "Actividades funcionales enfocadas en las tareas de la vida cotidiana, para favorecer tu independencia.",
         "icon": "daily-activities",
         "highlights": [
-          { "phrase": "mayor independencia", "color": "plum" }
+          {
+            "phrase": "tareas de la vida cotidiana",
+            "color": "plum"
+          }
         ]
       }
     ]
   },
   "audience": {
     "title": "¿Para quién es esta terapia?",
-    "description": "Nuestro programa está pensado específicamente para adultos mayores que buscan mantenerse activos e independientes, siempre bajo supervisión profesional y adaptado a cada historia clínica.",
+    "description": "Este espacio está dirigido a personas adultas mayores que desean mantener, recuperar o mejorar sus capacidades físicas y funcionales.",
     "highlights": [
-      { "phrase": "bajo supervisión profesional", "color": "plum" }
+      {
+        "phrase": "mantener, recuperar o mejorar",
+        "color": "plum"
+      }
     ],
-    "pullQuote": "No es un entrenamiento genérico: cada plan se diseña a partir de tu condición, tu historia clínica y tus objetivos reales.",
+    "pullQuote": "En caso de enfermedades, lesiones o limitaciones importantes, es necesario valorar previamente tu situación para determinar qué actividades son adecuadas.",
     "items": [
-      "Si buscas prevenir caídas y ganar seguridad al caminar y moverte",
-      "Si quieres mantener o recuperar tu independencia en actividades diarias",
-      "Si te estás recuperando de una cirugía o lesión y tu médico recomienda rehabilitación",
-      "Si buscas un acompañamiento cercano y adaptado a tu ritmo, no un entrenamiento genérico"
+      "Si deseas conservar tu movilidad y condición física",
+      "Si buscas trabajar tu equilibrio y coordinación",
+      "Si necesitas fortalecer tus habilidades para las actividades cotidianas",
+      "Si presentas dificultades para realizar algunas tareas de manera independiente",
+      "Si buscas acompañamiento durante procesos de recuperación funcional",
+      "Si deseas mantenerte activa y favorecer tu autonomía"
     ]
   },
   "faqs": [
     {
-      "question": "¿Necesito una referencia médica para iniciar la terapia?",
-      "answer": "Recomendamos tener una evaluación médica previa y, de ser posible, una referencia de tu médico geriatra para diseñar el plan de rehabilitación más adecuado a tus necesidades de salud."
+      "question": "¿Qué actividades se realizan durante las sesiones?",
+      "answer": "Se pueden trabajar ejercicios de movilidad, fortalecimiento muscular, equilibrio, coordinación, flexibilidad y actividades funcionales enfocadas en las tareas de la vida cotidiana."
     },
     {
-      "question": "¿Qué incluye la evaluación inicial?",
-      "answer": "La evaluación incluye una valoración de tu estado físico, funcional y ocupacional, incluyendo equilibrio, fuerza muscular, flexibilidad y actividades de la vida diaria, para crear un plan de terapia personalizado y realista."
+      "question": "¿Puedo asistir si tengo alguna enfermedad o condición física?",
+      "answer": "Sí, aunque es importante informar previamente sobre cualquier diagnóstico, lesión, cirugía, limitación de movimiento o condición de salud. Esto permitirá valorar las necesidades de cada persona y determinar las actividades más adecuadas."
     },
     {
-      "question": "¿Qué necesito llevar a las sesiones?",
-      "answer": "Solo ropa cómoda y zapatos antideslizantes. Nosotros proporcionamos todo el equipo terapéutico necesario durante la sesión."
+      "question": "¿Es necesario que me acompañe un familiar?",
+      "answer": "No necesariamente. Sin embargo, si la persona requiere apoyo para trasladarse o realizar determinadas actividades, puede ser conveniente que asista acompañada."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre terapia física y terapia ocupacional?",
+      "answer": "La terapia física se enfoca principalmente en las capacidades de movimiento, fuerza, equilibrio y movilidad. La terapia ocupacional busca favorecer la independencia en las actividades de la vida diaria. Ambas se complementan para trabajar la funcionalidad de la persona."
+    },
+    {
+      "question": "¿Qué debo llevar a las sesiones?",
+      "answer": "Se recomienda asistir con ropa cómoda, calzado cerrado y antideslizante, así como llevar los apoyos de movilidad que se utilicen habitualmente, si es el caso."
     },
     {
       "question": "¿Atienden en Toluca, Metepec, Zinacantepec y Lerma?",
       "answer": "Sí, nuestros servicios de terapia física y ocupacional para adultos mayores están disponibles para pacientes de estas zonas."
-    },
-    {
-      "question": "¿Esta terapia sustituye un tratamiento médico?",
-      "answer": "No, nuestro programa complementa las indicaciones de tu médico tratante; no sustituye diagnósticos, tratamientos ni medicamentos prescritos. Trabajamos en conjunto con la información que compartas de tu médico."
-    },
-    {
-      "question": "¿Cómo sé si mi familiar necesita este tipo de terapia?",
-      "answer": "Si notas dificultad para caminar, riesgo de caídas o pérdida de autonomía en actividades cotidianas, te recomendamos consultarlo primero con su médico y, con esa orientación, agendar una evaluación inicial con nosotros."
     },
     {
       "question": "¿Cómo puedo reservar?",
