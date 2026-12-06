@@ -4,70 +4,123 @@
   "slug": "sonoterapia",
   "heroSection": {
     "title": "Sonoterapia",
-    "subtitle": "Baño de Gong y Cuencos",
-    "description": "La Sonoterapia es una experiencia inmersiva que utiliza las vibraciones del Gong y los Cuencos tibetanos para liberar tensiones, armonizar tu energía y guiarte a un estado profundo de relajación. En Cuántica Studio creamos un espacio seguro donde el sonido te envuelve y te acompaña en un viaje hacia la calma interior.",
+    "description": "El Baño de Gong y Cuencos es una experiencia de sonoterapia que utiliza el sonido y las vibraciones de instrumentos como el gong y los cuencos para crear un ambiente envolvente de relajación y contemplación. Se le conoce como «baño» porque permaneces inmerso en un entorno sonoro, sin necesidad de realizar movimientos o participar activamente.",
+    "descriptionHighlights": [
+      {
+        "phrase": "ambiente envolvente de relajación y contemplación",
+        "color": "plum"
+      }
+    ],
     "mainImage": "/disciplines/cuencos-y-gong.webp",
     "ctaText": "Reserva tu sesión",
-    "ctaLink": "/#contacto"
+    "ctaLink": "/#contacto",
+    "subtitle": "Baño de Gong y Cuencos"
   },
   "whyCuantica": {
-    "title": "¿Por qué vivir una Sonoterapia en Cuántica Studio?",
-    "description": "En Cuántica Studio diseñamos sesiones de Sonoterapia que combinan el poder ancestral del sonido con un ambiente cuidado al detalle. Cada sesión es una invitación a soltar tensiones, reconectar con tu cuerpo y experimentar el bienestar integral a través de las vibraciones del Gong y los Cuencos.",
+    "title": "¿Por qué vivir esta experiencia en Cuántica Studio?",
+    "description": "En Cuántica Studio creemos que el bienestar también se construye a través de las experiencias que nos permiten hacer una pausa y reconectar con nosotros mismos. Nuestras sesiones de Baño de Gong y Cuencos están pensadas para ofrecerte un espacio cuidado, tranquilo y acogedor, donde puedas disfrutar de la experiencia sonora sin prisas ni exigencias.",
+    "secondaryDescription": "Cada encuentro es una oportunidad para salir de la rutina, regalarte tiempo de calidad y explorar nuevas formas de bienestar a través del sonido.",
+    "pullQuote": "Más que una actividad, es un espacio para escucharte, descansar y estar presente.",
+    "highlights": [
+      {
+        "phrase": "hacer una pausa y reconectar",
+        "color": "plum"
+      },
+      {
+        "phrase": "sin prisas ni exigencias",
+        "color": "pink"
+      },
+      {
+        "phrase": "escucharte, descansar y estar presente",
+        "color": "plum"
+      }
+    ],
     "image": {
-      "url": "/disciplines/cuencos-y-gong.webp",
-      "alt": "Sesión de Sonoterapia con cuencos y gong en Cuántica Studio"
+      "url": "/disciplines/cuencos-y-gong-2.webp",
+      "alt": "Sesión de Sonoterapia con cuencos y gong en Cuántica Studio",
+      "fit": "cover"
     }
   },
   "benefits": {
-    "title": "Beneficios de la Sonoterapia",
+    "title": "Lo que vas a vivir en cada sesión",
     "items": [
       {
-        "title": "Liberación de Tensiones",
-        "description": "Las vibraciones del sonido ayudan a liberar tensiones físicas y mentales acumuladas.",
-        "icon": "relaxation"
+        "title": "Una pausa del ritmo cotidiano",
+        "description": "Los sonidos acompañan un momento de pausa en el que puedes desconectarte del ritmo cotidiano y descansar.",
+        "icon": "experience",
+        "highlights": [
+          {
+            "phrase": "desconectarte del ritmo cotidiano",
+            "color": "pink"
+          }
+        ]
       },
       {
-        "title": "Armonización Energética",
-        "description": "Equilibra tu energía interior a través de frecuencias que resuenan con tu cuerpo.",
-        "icon": "harmony"
+        "title": "Tonalidades y resonancias",
+        "description": "A través de sus diferentes tonalidades, frecuencias y resonancias, el gong y los cuencos crean un entorno sonoro que te envuelve.",
+        "icon": "posture",
+        "highlights": [
+          {
+            "phrase": "tonalidades, frecuencias y resonancias",
+            "color": "plum"
+          }
+        ]
       },
       {
-        "title": "Relajación Profunda",
-        "description": "Alcanza estados profundos de calma y claridad mental mediante la inmersión sonora.",
-        "icon": "calm"
+        "title": "Atención a ti",
+        "description": "Sin moverte ni participar activamente, diriges tu atención hacia tus sensaciones y tu respiración.",
+        "icon": "confidence",
+        "highlights": [
+          {
+            "phrase": "tus sensaciones y tu respiración",
+            "color": "pink"
+          }
+        ]
       }
     ]
   },
   "audience": {
     "title": "¿Para quién va dirigida esta sesión?",
-    "description": "La Sonoterapia es para cualquier persona que busque reducir el estrés, liberar tensiones y vivir una experiencia de profunda relajación. No necesitas experiencia previa, solo disposición para dejarte llevar por el sonido.",
+    "description": "Está dirigido a cualquier persona interesada en descubrir los beneficios de la relajación a través del sonido, sin importar su edad o si tiene experiencia previa con prácticas de bienestar.",
+    "highlights": [
+      {
+        "phrase": "sin importar su edad",
+        "color": "plum"
+      }
+    ],
+    "pullQuote": "No necesitas conocimientos de meditación, yoga ni técnicas de respiración para participar.",
     "items": [
-      "Si buscas una práctica para reducir el estrés y la ansiedad",
-      "Si quieres experimentar una relajación profunda",
-      "Si deseas explorar el poder sanador del sonido",
-      "Si necesitas un espacio para pausar y reconectar contigo"
+      "Si buscas un momento de descanso y relajación",
+      "Si deseas hacer una pausa del estrés y las actividades cotidianas",
+      "Si tienes curiosidad por experimentar la sonoterapia",
+      "Si disfrutas de experiencias sensoriales y de introspección",
+      "Si quieres dedicar un espacio de tiempo a tu bienestar personal"
     ]
   },
   "faqs": [
     {
-      "question": "¿Qué es un Baño de Gong y Cuencos?",
-      "answer": "Es una experiencia sonora en la que te recuestas y te dejas envolver por las vibraciones del Gong y los Cuencos tibetanos. El sonido actúa como un suave masaje vibracional que relaja cuerpo y mente."
+      "question": "¿Necesito tener experiencia previa?",
+      "answer": "¡Para nada! No necesitas experiencia en meditación o sonoterapia. La experiencia está abierta a todas las personas que deseen descubrir y disfrutar de este encuentro sonoro."
     },
     {
-      "question": "¿Necesito experiencia previa en meditación?",
-      "answer": "No. La Sonoterapia es accesible para cualquier persona, sin importar tu experiencia previa en meditación o prácticas conscientes."
+      "question": "¿Tengo que realizar algún movimiento o ejercicio?",
+      "answer": "No. Durante la sesión permanecerás en una posición cómoda, generalmente recostado, mientras escuchas los sonidos y las vibraciones de los instrumentos."
     },
     {
-      "question": "¿Qué necesito llevar a mi primera sesión?",
-      "answer": "Te recomendamos ropa cómoda, un tapete o mat, una manta ligera y agua para después de la sesión."
+      "question": "¿Qué debo llevar?",
+      "answer": "Te recomendamos asistir con ropa cómoda, una cobija, un cojín o almohada y tu mat o tapete para sentirte más confortable durante la experiencia."
     },
     {
-      "question": "¿Cuánto dura una sesión?",
-      "answer": "Las sesiones suelen durar entre 60 y 90 minutos, incluyendo la preparación, el baño sonoro y un tiempo de integración."
+      "question": "¿Cuánto dura la sesión?",
+      "answer": "La duración es de una hora. Consulta los detalles del evento antes de realizar tu reservación."
     },
     {
-      "question": "¿Puedo hacerlo si tengo alguna condición médica?",
-      "answer": "Si estás embarazada, usas marcapasos o tienes alguna condición médica, consulta con tu médico antes de asistir y avísanos al momento de reservar para adaptar la experiencia."
+      "question": "¿Puedo asistir si nunca he practicado meditación?",
+      "answer": "¡Claro! No es necesario saber meditar. Puedes simplemente escuchar, descansar y experimentar los sonidos a tu propio ritmo."
+    },
+    {
+      "question": "¿Cómo puedo reservar?",
+      "answer": "Puedes reservar directamente desde nuestro sistema de reservas en línea. Si necesitas más información, también puedes contactarnos por WhatsApp al 722 670 9287 o por correo a ventas1@cuantica-studio.mx."
     }
   ]
 }

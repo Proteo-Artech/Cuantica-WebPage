@@ -34,13 +34,6 @@
     "imageClasses": "[object-position:center_40%]"
   },
   {
-    "name": "Terapia Física y Ocupacional para el Adulto Mayor",
-    "category": "danza",
-    "image": "/disciplines/terapia-fisica.webp",
-    "description": "Programa terapéutico para mejorar movilidad, independencia y bienestar en la tercera edad.",
-    "imageClasses": "[object-position:center_30%]"
-  },
-  {
     "name": "Yoga",
     "category": "wellness",
     "image": "/disciplines/yoga.webp",
@@ -53,5 +46,12 @@
     "image": "/disciplines/cuencos-y-gong.webp",
     "description": "Baño de Gong y Cuencos. Experiencia sonora que libera tensiones y relaja profundamente.",
     "imageClasses": "[object-position:center_70%]"
+  },
+  {
+    "name": "Terapia Física y Ocupacional para el Adulto Mayor",
+    "category": "wellness",
+    "image": "/disciplines/terapia-fisica.webp",
+    "description": "Programa terapéutico para mejorar movilidad, independencia y bienestar en la tercera edad.",
+    "imageClasses": "[object-position:center_30%]"
   }
 ]
