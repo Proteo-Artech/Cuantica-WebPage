@@ -6,6 +6,7 @@ import Services from "../components/Services";
 import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 import DisciplineCarousel from "../components/DisciplineCarousel";
+import VideoShowcase from "../components/VideoShowcase";
 import WelcomeScreen from "../components/WelcomeScreen";
 
 export default function Home() {
@@ -23,6 +24,7 @@ export default function Home() {
           <div id="disciplinas">
             <DisciplineCarousel />
           </div>
+          <VideoShowcase />
           <div id="profesores">
             <About />
           </div>

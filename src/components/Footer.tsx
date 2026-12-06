@@ -183,7 +183,16 @@ export default function Footer() {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
             <p className="text-xs sm:text-sm text-white/55 font-light">
               © {new Date().getFullYear()} Cuántica Studio. Todos los derechos
-              reservados.
+              reservados. Sitio Web desarrollado por:{" "}
+              <a
+                href="https://www.proteoartech.com"
+                target="_blank"
+                rel="noopener"
+                className="underline underline-offset-2 text-white/80 hover:text-white"
+              >
+                Artech
+              </a>
+              .
             </p>
             <p
               className="footer-lead text-xs sm:text-sm italic"
